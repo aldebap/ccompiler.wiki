@@ -1,5 +1,3 @@
-# Compiler command line options
-
 `compiler [options] file...`
 
 | option | description |
