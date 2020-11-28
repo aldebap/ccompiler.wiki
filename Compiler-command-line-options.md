@@ -3,6 +3,6 @@
 | option | description |
 | ------ | ----------- |
 | `--help` | Display help information |
-| `-I` | Preprocess only; do not compile, assemble or link |
+| `-I <dir>` | Add <dir> to the preprocessor's include search paths |
 | `-E` | Preprocess only; do not compile, assemble or link |
 | `--trace` | Display detailed trace information of compiler execution |
